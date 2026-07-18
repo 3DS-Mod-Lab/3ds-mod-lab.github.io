@@ -1,0 +1,1 @@
+import{$ as e,A as t,B as n}from"./chunks/framework.HO2YJOyk.js";var r=JSON.parse(`{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"guides/2ds/Qi/Qi.md","filePath":"guides/2ds/Qi/Qi.md"}`),i={name:`guides/2ds/Qi/Qi.md`};function a(t,r,i,a,o,s){return e(),n(`div`)}var o=t(i,[[`render`,a]]);export{r as __pageData,o as default};
